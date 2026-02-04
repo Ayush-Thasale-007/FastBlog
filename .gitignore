@@ -21,6 +21,7 @@ venv
 docs.zip
 archive.zip
 blog.db
+.env
 
 # vim temporary files
 *~
