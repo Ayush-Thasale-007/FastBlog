@@ -17,6 +17,7 @@ class UserCreate(UserBase):
 class UserPublic(BaseModel):
     model_config = ConfigDict(from_attributes=True)
     id: int
+    username: str
     image_file: Optional[str]
     image_path: Optional[str]
 
@@ -29,7 +30,7 @@ class UserUpdate(BaseModel):
     image_file: Optional[str] = None
     
     
-class TokenSchema(BaseModel):
+class Token(BaseModel):
     access_token: str
     token_type: str
 
