@@ -44,8 +44,7 @@ class PostBase(BaseModel):
 
 
 class PostCreate(PostBase):
-    user_id: int ## TEMPORARY, will be set from auth token in real use case
-
+    pass
 
 class PostUpdate(PostBase):
     title: Optional[str]= Field(default=None, min_length=1, max_length=100)
